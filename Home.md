@@ -8,13 +8,13 @@ Two ways to build zrouter.org:
 
 It will display menu:
 
-**Device		Select the target device**
-**BaseProfile	Select base profile**
-**Profiles	Select profiles to build**
-**Paths		Set the paths of sources and build obje**
-**Save		Save build profile**
-**Load		Load build profile**
-**Build		Build ZRouter !**
+* **Device		Select the target device**
+* **BaseProfile	Select base profile**
+* **Profiles	Select profiles to build**
+* **Paths		Set the paths of sources and build obje**
+* **Save		Save build profile**
+* **Load		Load build profile**
+* **Build		Build ZRouter !**
 
 * **Device**		Select the target device
 Here you can select device for which to build firmware
