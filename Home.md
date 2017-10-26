@@ -16,6 +16,8 @@ It will display menu:
 * **Load		Load build profile**
 * **Build		Build ZRouter !**
 
+***
+
 * **Device**		Select the target device
 Here you can select device for which to build firmware
 
